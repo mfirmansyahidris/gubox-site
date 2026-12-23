@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>guBOX for Mac</title>
+<meta name="description" content="guBOX is a free, native utility box for the Mac: live system readings, menu bar indicators, a scroll direction for each device, and tools that open from the notch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<symbol id="icon" viewBox="100 100 824 824"><rect x="100" y="100" width="824" height="824" rx="190" fill="#2A2D36"/><path d="M392 420V352a64 64 0 0 1 64-64h112a64 64 0 0 1 64 64V420" fill="none" stroke="#fff" stroke-width="58"/><path d="M286 392H738a62 62 0 0 1 62 62V552H224V454a62 62 0 0 1 62-62Z" fill="#A78BFA"/><path d="M224 552H800V700a62 62 0 0 1-62 62H286a62 62 0 0 1-62-62Z" fill="#7C3AED"/><path d="M430 530H594V592a44 44 0 0 1-44 44H474a44 44 0 0 1-44-44Z" fill="#fff"/></symbol>
+<symbol id="down" viewBox="0 0 20 20"><path d="M10 3v10m-4.500-4L10 13.500 14.500 9M4 17h12" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<nav class="nav" aria-label="Main">
+ <a class="home r" href="#top"><svg aria-hidden="true"><use href="#icon"/></svg>guBOX</a>
+ <a class="mid" href="#overview">Overview</a><a class="mid" href="#menubar">Menu bar</a><a class="mid" href="#scroll">Scroll</a><a class="mid" href="#notch">Notch</a>
+ <a class="get" href="#install">Download</a>
+</nav>
+
+<main id="top">
+<section class="open"><div class="scene">
+ <div class="peg"></div>
+ <div class="words wrap">
+  <h1>The utility box for your Mac</h1>
+  <p>System readings, menu bar indicators, a scroll direction for each device, and tools that open from the notch. Free, native and open source.</p>
+  <div class="go"><a class="btn" href="https://github.com/mfirmansyahidris/gubox/releases/download/v0.2.0/gubox-0.2.0.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download .dmg</a><a class="btn alt" href="#overview">Try the features</a></div>
+  <small>guBOX 0.2.0, 6.4 MB. For macOS 14 or later on Apple silicon.</small>
+ </div>
+ <div class="box" aria-hidden="true">
+  <svg class="lid" viewBox="200 402 624 360"><path d="M392 420V352a64 64 0 0 1 64-64h112a64 64 0 0 1 64 64V420" fill="none" stroke="#fff" stroke-width="58"/><path d="M286 392H738a62 62 0 0 1 62 62V552H224V454a62 62 0 0 1 62-62Z" fill="#A78BFA"/><path d="M286 392H738a62 62 0 0 1 60 46H226a62 62 0 0 1 60-46Z" fill="#BBA4FC"/></svg>
+  <svg viewBox="200 402 624 360"><path d="M236 536H788V600H236Z" fill="#3B1578"/></svg>
+  <div class="tool" style="--x:9%;--w:24%;--dx:-46%;--dy:-215px;--r:-9deg;--m:34px;--y0:-6px"><div class="tile"><div class="dial"><div class="ring" data-v="cpu"></div><b class="r"><span data-n="cpu"></span>%</b></div><p>CPU</p></div></div>
+  <div class="tool" style="--x:62%;--w:15%;--dx:70%;--dy:-250px;--r:8deg;--m:44px;--y0:-22px"><svg viewBox="0 0 90 140"><rect x="4" y="4" width="82" height="132" rx="41" fill="#fff"/><path d="M45 4v52" stroke="#D9CEFA" stroke-width="4"/><rect class="wheel" x="37" y="24" width="16" height="32" rx="8" fill="#7C3AED"/></svg></div>
+  <div class="tool" style="--x:33%;--w:35%;--dx:0%;--dy:-130px;--r:2deg;--m:22px;--y0:6px"><div class="tile dark"><span>~</span> swift build<br><i>Build complete!</i></div></div>
+  <svg viewBox="200 402 624 360"><path d="M224 560H800V700a62 62 0 0 1-62 62H286a62 62 0 0 1-62-62Z" fill="#7C3AED"/><path d="M224 560H800v22H224Z" fill="#9661F5"/><path d="M700 582h100V700a62 62 0 0 1-62 62h-60c30-50 40-110 22-180Z" fill="#6A2BD9"/><path d="M430 540H594V602a44 44 0 0 1-44 44H474a44 44 0 0 1-44-44Z" fill="#fff"/><path d="M550 540h44v62a44 44 0 0 1-44 44h-20c18-28 26-64 20-106Z" fill="#E4DAFF"/></svg>
+ </div>
+</div></section>
+
+<section class="feat ink" id="overview">
+ <div class="hill a"></div><div class="hill b"></div>
+ <div class="wrap duo">
+  <div class="say"><h2>See what your Mac is doing</h2><p>Overview puts CPU, memory, network, disk, temperatures and the fan on one page, with the apps that use the most of each.</p>
+   <button class="btn lite" id="heavy" aria-pressed="false">Run a heavy task</button><p class="tip">Watch the load, the heat and the fan. Click a card to change how it looks.</p></div>
+  <div class="scr lift"><div class="in win" id="dash">
+   <div class="side"><div class="lights"><i></i><i></i><i></i></div><span class="on">Overview</span><span>Menu bar</span><span>Scroll</span><span>Notch</span><span>Settings</span></div>
+   <div class="cells"></div>
+  </div></div>
+ </div>
+</section>
+
+<section class="feat pale" id="menubar">
+ <div class="hill a"></div>
+ <div class="wrap duo flip">
+  <div class="say"><h2>Keep an eye on it from the menu bar</h2><p>Show the readings you choose as rings, graphs or numbers. One click opens the mini dashboard, and an arrow hides other apps' icons.</p><p class="tip">Click the readings, or the arrow beside them.</p></div>
+  <div class="scr lift"><div class="in desk top" id="mb">
+   <div class="sun"></div><div class="sea"></div>
+   <div class="bar"><b>Finder</b><span>File</span><span>Edit</span><span class="wide">View</span><span class="sp"></span>
+    <div class="others"><i></i><i></i><i></i><i></i></div>
+    <button class="arrow" aria-expanded="true" aria-label="Other apps' icons"><svg viewBox="0 0 10 16"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="ind" aria-expanded="false" aria-controls="mini" aria-label="guBOX readings"><span>↑ <b data-n="up"></b> KB/s<br>↓ <b data-n="dn"></b> KB/s</span><i class="ring" data-v="cpu" style="--c:#85B7EB"></i><i class="ring" data-v="mem" style="--c:#CDBEFF"></i><i class="ring" data-v="tmp" data-heat></i><em><b data-n="tmp"></b>°</em></button>
+   </div>
+   <div class="mini" id="mini"><b class="r">guBOX</b><div class="four"></div>
+    <dl><dt>Temperatures</dt><dd>Chip <b data-n="tmp"></b>° · SSD <b data-n="ssd"></b>° · Battery 33°</dd><dt>Swap</dt><dd>2.4 GB</dd><dt>Battery</dt><dd>84%</dd><dt>Thermal state</dt><dd id="thermal">Normal</dd></dl>
+    <a href="#overview">Open Dashboard</a></div>
+  </div></div>
+ </div>
+</section>
+
+<section class="feat lilac" id="scroll">
+ <div class="hill a"></div>
+ <div class="wrap duo">
+  <div class="say"><h2>Scroll your way on every device</h2><p>macOS has one scroll direction for the mouse and the trackpad together. guBOX Scroll gives each its own, at the same time.</p><p class="tip">Switch a direction, or drag on the mouse or the trackpad.</p></div>
+  <div class="scr lift"><div class="in win pads">
+   <div class="dev"></div>
+   <div class="doc" aria-hidden="true"><div></div></div>
+  </div></div>
+ </div>
+</section>
+
+<section class="feat deep" id="notch">
+ <div class="hill a"></div><div class="hill b"></div>
+ <div class="wrap mast"><h2>Put the notch to work</h2><p>Rest the pointer on it and it opens: a terminal, notes, a file shelf, a timer and keep awake. Click elsewhere and it closes.</p><p class="tip">Click the notch, write a note, start the timer, or drag a file onto it.</p></div>
+ <div class="wrap"><div class="scr lift big"><div class="in desk mid" id="nb">
+  <div class="sun"></div><div class="sea"></div>
+  <div class="bar"><b>Finder</b><span>File</span><span class="wide">Edit</span><span class="wide">View</span><span class="sp"></span><span class="wide">Thu 24 Dec</span><span>9:41</span></div>
+  <div class="nook">
+   <button class="lip" aria-expanded="false" aria-controls="panel"><span class="sr">Open or close the notch</span><i class="live"></i></button>
+   <div class="panel" id="panel"><div class="nt" role="group" aria-label="Notch tabs"></div>
+    <div class="pane"><div class="term" aria-live="polite"></div><form class="cmd"><label for="sh">~ %</label><input id="sh" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type help"></form></div>
+    <div class="pane"><label class="sr" for="memo">Quick note</label><textarea id="memo" spellcheck="false">Buy a USB-C cable
+Call the print shop before Friday</textarea></div>
+    <div class="pane"><div class="shelf"></div></div>
+    <div class="pane"><div class="knobs"><button id="awake" aria-pressed="false"><i><svg viewBox="0 0 20 20"><path d="M3 8h11v4a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Zm11 1h1a2 2 0 0 1 0 4h-1M7 2v3m3-3v3" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Keep awake</span></button><button id="timer" aria-pressed="false"><i><b>5:00</b></i><span>Timer</span></button><button id="watch" aria-pressed="false"><i><b>0:00</b></i><span>Stopwatch</span></button></div></div>
+   </div></div>
+  <div class="files"></div>
+ </div></div></div>
+</section>
+
+<section class="light"><div class="wrap">
+ <div><h2>Add one feature, or all of them</h2><p>Each feature is its own small process and runs only if you add it. The dashboard takes no memory once you close its window.</p><p>Remove a feature with a right-click in the sidebar. Its settings stay for next time.</p></div>
+ <div class="use">
+  <div><span>Dashboard, closed</span><b class="r">0 MB</b><u><i style="--v:0"></i></u></div>
+  <div><span>Notch</span><b class="r">about 10 MB</b><u><i style="--v:36"></i></u><small>About 28 MB with the terminal open</small></div>
+  <div><span>Menu bar</span><b class="r">11 to 13 MB</b><u><i style="--v:46"></i></u></div>
+  <small>Memory use measured on an M-series Mac.</small>
+ </div>
+</div></section>
+
+<section class="inst" id="install"><div class="peg"></div><div class="wrap">
+ <div class="head"><h2>Install guBOX</h2><p>Download the disk image, or use Homebrew. After that, guBOX updates itself with one click.</p></div>
+ <div class="dmg" aria-hidden="true"><div class="lights"><i></i><i></i><i></i><b>guBOX</b></div><div class="drag">
+  <div class="app"><svg viewBox="0 0 100 100"><use href="#icon"/></svg>guBOX</div>
+  <div class="arr"><svg viewBox="0 0 60 30"><path d="M4 15h48M40 4l13 11-13 11" fill="none" stroke="#A78BFA" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div class="fold"><svg viewBox="0 0 100 100"><path d="M10 26a8 8 0 0 1 8-8h22l9 10h33a8 8 0 0 1 8 8v42a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8Z" fill="#378ADD"/><path d="M10 40h80v38a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8Z" fill="#85B7EB"/><path d="m50 50-13 24m13-24 13 24m-30-9h34" stroke="#185FA5" stroke-width="5" stroke-linecap="round" fill="none"/></svg>Applications</div>
+ </div></div>
+ <div><ol>
+  <li><div><h3>Download the .dmg and open it</h3><p>6.4 MB, for macOS 14 or later on Apple silicon.</p></div></li>
+  <li><div><h3>Drag guBOX to Applications</h3><p>Every feature is inside this one app.</p></div></li>
+  <li><div><h3>Allow it the first time</h3><p>guBOX is not notarized by Apple, so macOS blocks it once. Open System Settings, then Privacy &amp; Security, and click Open Anyway.</p></div></li>
+ </ol><a class="btn" href="https://github.com/mfirmansyahidris/gubox/releases/download/v0.2.0/gubox-0.2.0.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download .dmg</a></div>
+ <div class="brew"><div><h3>Homebrew</h3><code id="cmd">brew install --cask mfirmansyahidris/tap/gubox</code></div><button id="copy" aria-live="polite">Copy command</button></div>
+</div></section>
+</main>
+<footer><div class="wrap"><b class="r">guBOX</b><a href="https://github.com/mfirmansyahidris/gubox">Source code</a><a href="https://github.com/mfirmansyahidris/gubox/releases">Releases</a><a href="https://github.com/mfirmansyahidris/gubox/issues">Report a problem</a><span>MIT License</span></div></footer>
+<script src="main.js"></script>
+</body>
+</html>
