@@ -96,12 +96,13 @@ $('.nt').innerHTML = `<div>${tab(tabs[0], 0) + tab(tabs[1], 1)}</div><div>${tab(
 const pick = i => { panes.forEach((p, k) => p.classList.toggle('on', k === i)); $$('.nt button').forEach(b => press(b, +b.dataset.i === i)); };
 let used = false;
 let away = false; // closed because it was leaving the window, so it opens again when it's back
-const open = on => { away = false; nook.classList.toggle('on', on); lip.setAttribute('aria-expanded', on); };
+const open = on => { if (on && $('#nb').classList.contains('up')) return; away = false; // not while presenting
+ nook.classList.toggle('on', on); lip.setAttribute('aria-expanded', on); };
 const shown = () => { const r = $('.panel').getBoundingClientRect(); return (Math.min(r.bottom, innerHeight) - Math.max(r.top, 0)) / r.height; };
 const show = () => { if (shown() < .6) away = true; else open(true); };
 let before = 0;
 addEventListener('scroll', () => { const part = shown(); if (part < .45 && before >= .45 && nook.classList.contains('on')) { open(false); away = true; } else if (part > .6 && away) open(true); before = part; }, {passive: true});
-pick(1);
+pick(3);
 lip.onclick = () => { used = true; open(!nook.classList.contains('on')); };
 $('.nt').onclick = e => { const b = e.target.closest('button'); if (b) { used = true; pick(+b.dataset.i); } };
 $('#nb').addEventListener('click', e => { if (!nook.contains(e.target) && !e.target.closest('.file')) { used = true; open(false); } });
@@ -140,6 +141,7 @@ let left = 300, run = 0, going = '';
 const clocks = () => { text($('#timer b'), mmss(left)); text($('#watch b'), mmss(run)); press($('#timer'), going === 'timer'); press($('#watch'), going === 'watch'); nook.classList.toggle('busy', !!going); text($('.live'), going === 'timer' ? mmss(left) : going === 'watch' ? mmss(run) : ''); };
 $('#timer').onclick = () => { if (!left) left = 300; going = going === 'timer' ? '' : 'timer'; clocks(); };
 $('#watch').onclick = () => { if (going === 'watch') going = ''; else { run = 0; going = 'watch'; } clocks(); };
+$('#show').addEventListener('click', () => { used = true; open(false); }); // present.js brings the tools
 $('#awake').onclick = e => press(e.currentTarget, e.currentTarget.getAttribute('aria-pressed') !== 'true');
 setInterval(() => { if (going === 'timer' && --left <= 0) { left = 0; going = ''; pick(3); show(); } if (going === 'watch') run++; if (going || !left) clocks(); }, 1000);
 

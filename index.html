@@ -17,7 +17,7 @@
 
 <nav class="nav" aria-label="Main">
  <a class="home r" href="#top"><svg aria-hidden="true"><use href="#icon"/></svg>guBOX</a>
- <a class="mid" href="#overview">Overview</a><a class="mid" href="#menubar">Menu bar</a><a class="mid" href="#scroll">Scroll</a><a class="mid" href="#notch">Notch</a>
+ <a class="mid" href="#overview">Overview</a><a class="mid" href="#menubar">Menu bar</a><a class="mid" href="#scroll">Scroll</a><a class="mid" href="#notch">Notch</a><a class="mid" href="#features">All features</a>
  <a class="get" href="#install">Download</a>
 </nav>
 
@@ -83,10 +83,16 @@
 
 <section class="feat deep" id="notch">
  <div class="hill a"></div><div class="hill b"></div>
- <div class="wrap mast"><h2>Put the notch to work</h2><p>Rest the pointer on it and it opens: a terminal, notes, a file shelf, a timer and keep awake. Click elsewhere and it closes.</p><p class="tip">Click the notch, write a note, start the timer, or drag a file onto it.</p></div>
+ <div class="wrap mast"><h2>Put the notch to work</h2><p>Rest the pointer on it and it opens: a terminal, notes, a file shelf, a timer, keep awake and more. Click elsewhere and it closes.</p><p>Present puts its tools beside the camera: pens, arrows and boxes, a spotlight and zoom.</p><p class="tip">Write a note, drag a file onto the notch, or press Present and draw on the slide.</p></div>
  <div class="wrap"><div class="scr lift big"><div class="in desk mid" id="nb">
-  <div class="sun"></div><div class="sea"></div>
-  <div class="bar"><b>Finder</b><span>File</span><span class="wide">Edit</span><span class="wide">View</span><span class="sp"></span><span class="wide">Thu 24 Dec</span><span>9:41</span></div>
+  <div class="stage">
+   <div class="sun"></div><div class="sea"></div>
+   <div class="bar"><b>Finder</b><span>File</span><span class="wide">Edit</span><span class="wide">View</span><span class="sp"></span><span class="wide">Thu 24 Dec</span><span>9:41</span></div>
+   <div class="files"></div>
+   <div class="slide"><div><h3>Summer brings the crowds</h3><p>Museum visitors per season</p></div><div class="chart"><div><b>18k</b><i style="--v:58"></i><span>Spring</span></div><div class=top><b>31k</b><i style="--v:100"></i><span>Summer</span></div><div><b>24k</b><i style="--v:77"></i><span>Autumn</span></div><div><b>12k</b><i style="--v:39"></i><span>Winter</span></div></div></div>
+   <svg class="inkl" preserveAspectRatio="none" aria-hidden="true"></svg>
+  </div>
+  <i class="spot"></i><i class="halo"></i>
   <div class="nook">
    <button class="lip" aria-expanded="false" aria-controls="panel"><span class="sr">Open or close the notch</span><i class="live"></i></button>
    <div class="panel" id="panel"><div class="nt" role="group" aria-label="Notch tabs"></div>
@@ -94,10 +100,73 @@
     <div class="pane"><label class="sr" for="memo">Quick note</label><textarea id="memo" spellcheck="false">Buy a USB-C cable
 Call the print shop before Friday</textarea></div>
     <div class="pane"><div class="shelf"></div></div>
-    <div class="pane"><div class="knobs"><button id="awake" aria-pressed="false"><i><svg viewBox="0 0 20 20"><path d="M3 8h11v4a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Zm11 1h1a2 2 0 0 1 0 4h-1M7 2v3m3-3v3" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Keep awake</span></button><button id="timer" aria-pressed="false"><i><b>5:00</b></i><span>Timer</span></button><button id="watch" aria-pressed="false"><i><b>0:00</b></i><span>Stopwatch</span></button></div></div>
-   </div></div>
-  <div class="files"></div>
+    <div class="pane"><div class="knobs"><button id="awake" aria-pressed="false"><i><svg viewBox="0 0 20 20"><path d="M3 8h11v4a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Zm11 1h1a2 2 0 0 1 0 4h-1M7 2v3m3-3v3" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Keep awake</span></button><button id="timer" aria-pressed="false"><i><b>5:00</b></i><span>Timer</span></button><button id="watch" aria-pressed="false"><i><b>0:00</b></i><span>Stopwatch</span></button><button id="show"><i><svg viewBox="0 0 20 20"><path d="M4 16l1-4 8.500-8.500 3 3L8 15ZM11.500 5.500l3 3" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Present</span></button></div></div>
+   </div>
+   <div class="tools" role="group" aria-label="Presentation tools"><div><button data-tool="pen" aria-pressed="true" aria-label="Pen" title="Pen"><svg viewBox="0 0 20 20"><path d="M10 17V9M6 12l4-9 4 9-1.500 5h-5Z" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button data-tool="mark" aria-pressed="false" aria-label="Highlighter" title="Highlighter"><svg viewBox="0 0 20 20"><path d="M4 16h12M7 13l-1-4 6-6 4 4-6 6Zm-1-4 4 4" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button data-tool="arrow" aria-pressed="false" aria-label="Arrow" title="Arrow"><svg viewBox="0 0 20 20"><path d="M5 15 15 5M8 5h7v7" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button data-tool="box" aria-pressed="false" aria-label="Box" title="Box"><svg viewBox="0 0 20 20"><path d="M3 5h14v10H3Z" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button data-ink="#FF3B30" aria-pressed="true" aria-label="Red" title="Red"><i style="--c:#FF3B30"></i></button><button data-ink="#FF9500" aria-pressed="false" aria-label="Orange" title="Orange"><i style="--c:#FF9500"></i></button><button data-ink="#007AFF" aria-pressed="false" aria-label="Blue" title="Blue"><i style="--c:#007AFF"></i></button></div><div><button data-fx="halo" aria-pressed="false" aria-label="Highlight the pointer" title="Highlight the pointer"><svg viewBox="0 0 20 20"><path d="M8 8l8 3-3.500 1.500L11 16ZM8 2v2M2 8h2M3.800 3.800l1.400 1.400M12.200 3.800l-1.400 1.400M3.800 12.200l1.400-1.400" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button data-fx="spot" aria-pressed="false" aria-label="Spotlight" title="Spotlight"><svg viewBox="0 0 20 20"><path d="M10 2.500a7.500 7.500 0 1 1 0 15 7.500 7.500 0 0 1 0-15" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="10" r="4" fill="currentColor"/></svg></button><button data-fx="zoom" aria-pressed="false" aria-label="Zoom" title="Zoom"><svg viewBox="0 0 20 20"><path d="M8.500 3a5.500 5.500 0 1 1 0 11 5.500 5.500 0 0 1 0-11M13 13l4 4M8.500 6.500v4M6.500 8.500h4" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span></span><button data-do="undo" aria-label="Undo" title="Undo"><svg viewBox="0 0 20 20"><path d="M7 4 3 8l4 4M3.500 8H12a4 4 0 0 1 0 8H8" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button data-do="clear" aria-label="Clear all" title="Clear all"><svg viewBox="0 0 20 20"><path d="M4 5.500h12M8 5.500V3.500h4v2M5.500 5.500l.8 11h7.400l.8-11M8.500 8.500v5M11.500 8.500v5" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button data-do="done" aria-label="Done" title="Done"><svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+  </div>
  </div></div></div>
+</section>
+
+<section class="feat ink" id="features">
+ <div class="hill a"></div>
+ <div class="wrap all"><h2>Everything in the box</h2>
+  <section><div><h3>Overview</h3><p>Your Mac on one page.</p></div><dl>
+   <div><dt>CPU, memory, network and disk</dt><dd>Live, each as a number, a ring, a graph or bars. The CPU also shows every core.</dd></div>
+   <div><dt>Temperature and fan</dt><dd>The chip, the SSD and the battery, and the fan’s speed if your Mac has one.</dd></div>
+   <div><dt>Battery</dt><dd>The last 24 hours, its health and its charge cycles.</dd></div>
+   <div><dt>Top apps</dt><dd>What uses the most CPU, memory, network, disk and battery.</dd></div>
+   <div><dt>SSD health</dt><dd>How much of its rated life is used, and how much is written per day.</dd></div>
+   <div><dt>This Mac</dt><dd>Chip, memory, macOS version, uptime and thermal state.</dd></div>
+  </dl></section>
+  <section><div><h3>Menu bar</h3><p>Readings where you always see them.</p></div><dl>
+   <div><dt>Indicators</dt><dd>CPU, memory, network, disk activity, disk space, and the chip, SSD and battery temperatures.</dd></div>
+   <div><dt>Your own look</dt><dd>A ring, graph, bars, pie or only a number, in your sizes, colours and order.</dd></div>
+   <div><dt>Warnings</dt><dd>A reading changes colour above the limit you set.</dd></div>
+   <div><dt>Swap</dt><dd>The memory ring also shows how much memory has moved to the disk.</dd></div>
+   <div><dt>Mini dashboard</dt><dd>One click on the readings opens it. Rest the pointer on one for its details.</dd></div>
+   <div><dt>Together or separate</dt><dd>One item for every reading, or one each, anywhere in the menu bar.</dd></div>
+   <div><dt>Collapse</dt><dd>Other apps’ icons hide behind an arrow, and hide again after a delay you choose.</dd></div>
+  </dl></section>
+  <section><div><h3>Scroll</h3><p>Needs the Accessibility permission.</p></div><dl>
+   <div><dt>A direction for each device</dt><dd>Natural for the trackpad and Standard for the mouse, or any other mix, at the same time.</dd></div>
+   <div><dt>Sideways too</dt><dd>Left and right can turn around along with up and down.</dd></div>
+   <div><dt>Magic Mouse</dt><dd>It scrolls like a trackpad, so it follows the trackpad’s direction.</dd></div>
+  </dl></section>
+  <section><div><h3>Notch tabs</h3><p>Choose which ones show, and on which side of the camera. macOS asks you first for Today, Reminders, Now playing, Screenshots and Mirror.</p></div><dl>
+   <div><dt>Terminal</dt><dd>Your own shell. It keeps running while the notch is closed.</dd></div>
+   <div><dt>Quick note</dt><dd>One note, saved as you type.</dd></div>
+   <div><dt>File shelf</dt><dd>Drop files to keep them for a moment, then drag them out, several at once. Pin apps and folders.</dd></div>
+   <div><dt>Snippets</dt><dd>Saved text. Click one to copy it.</dd></div>
+   <div><dt>Clipboard history</dt><dd>The text you copied lately.</dd></div>
+   <div><dt>Screenshots</dt><dd>The latest ones, ready to drag into a message.</dd></div>
+   <div><dt>Today</dt><dd>Today’s events, with a button to join online meetings.</dd></div>
+   <div><dt>Reminders</dt><dd>The ones that are not done yet.</dd></div>
+   <div><dt>Now playing</dt><dd>What Music or Spotify plays, with controls.</dd></div>
+   <div><dt>Mirror</dt><dd>Your camera, to check how you look before a call.</dd></div>
+  </dl></section>
+  <section><div><h3>Notch tools</h3><p>In the Features tab, and around the closed notch.</p></div><dl>
+   <div><dt>Keep awake</dt><dd>From 15 minutes to until you turn it off, also with the lid closed while the charger is connected.</dd></div>
+   <div><dt>Timer and stopwatch</dt><dd>The time shows beside the closed notch.</dd></div>
+   <div><dt>Lock keyboard</dt><dd>Turns off the built-in keyboard for up to 5 minutes, to clean it. Needs macOS 15 and the Input Monitoring permission.</dd></div>
+   <div><dt>Clock</dt><dd>Opens the Clock app.</dd></div>
+   <div><dt>Alerts</dt><dd>Low battery, charger, a hot Mac, high CPU, memory pressure and a disk that is almost full.</dd></div>
+   <div><dt>Your own notch</dt><dd>Its size, colour and animation, and a light along its edge. It opens when you point at it, click it or press ⌃`.</dd></div>
+  </dl></section>
+  <section><div><h3>Present</h3><p>Also in the Features tab.</p></div><dl>
+   <div><dt>Pen and highlighter</dt><dd>In red, orange or blue.</dd></div>
+   <div><dt>Arrow and box</dt><dd>Drag to point at something, or to frame it.</dd></div>
+   <div><dt>Pointer highlight</dt><dd>A ring around the pointer that everyone can follow.</dd></div>
+   <div><dt>Spotlight</dt><dd>Dims everything but the place you point at.</dd></div>
+   <div><dt>Zoom</dt><dd>Twice the size, around the pointer. Needs the Screen Recording permission.</dd></div>
+   <div><dt>Undo, clear and Esc</dt><dd>Esc clears what you drew, then the effects, then closes the tools.</dd></div>
+  </dl></section>
+  <section><div><h3>The app</h3><p>One app in Applications.</p></div><dl>
+   <div><dt>Only what you add</dt><dd>Add or remove Menu bar, Scroll and Notch at any time. Their settings are kept.</dd></div>
+   <div><dt>Updates</dt><dd>guBOX checks for a new version, and installs it with one click.</dd></div>
+   <div><dt>Start at login</dt><dd>A switch for each feature.</dd></div>
+   <div><dt>Private</dt><dd>Your data stays on this Mac. guBOX goes online only to check for updates and download them.</dd></div>
+  </dl></section>
+ </div>
 </section>
 
 <section class="light"><div class="wrap">
@@ -127,6 +196,7 @@ Call the print shop before Friday</textarea></div>
 </main>
 <footer><div class="wrap"><b class="r">guBOX</b><a href="https://github.com/mfirmansyahidris/gubox">Source code</a><a href="release-notes.html">Release notes</a><a href="https://github.com/mfirmansyahidris/gubox/releases">Releases</a><a href="https://github.com/mfirmansyahidris/gubox/issues">Report a problem</a><span>MIT License</span></div></footer>
 <script src="main.js"></script>
+<script src="present.js"></script>
 <script src="scrollbar.js"></script>
 </body>
 </html>
