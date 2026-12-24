@@ -164,19 +164,5 @@ const go = () => { aim(); if (still || document.hidden) return void put(true); i
 addEventListener('scroll', go, {passive: true}); addEventListener('resize', go); aim(); put(true);
 if (!still && matchMedia('(pointer:fine)').matches) $('.scene').addEventListener('pointermove', e => { const s = e.currentTarget.style; s.setProperty('--mx', (e.clientX / innerWidth * 2 - 1).toFixed(3)); s.setProperty('--my', (e.clientY / innerHeight * 2 - 1).toFixed(3)); }, {passive: true});
 
-/* The purple scroll bar */
-if (matchMedia('(pointer:fine)').matches) {
- const root = document.documentElement, thumb = document.createElement('div'), gap = 4;
- let long, room, tall;
- thumb.className = 'thumb'; thumb.setAttribute('aria-hidden', 'true'); document.body.append(thumb); root.classList.add('float');
- const at = () => { const y = gap + (room ? scrollY / room : 0) * (innerHeight - tall - gap * 2), mid = y + tall / 2, b = $('.inst').getBoundingClientRect();
-  thumb.style.transform = `translateY(${y.toFixed(1)}px)`; thumb.classList.toggle('lit', b.top < mid && b.bottom > mid); };
- const fit = () => { long = root.scrollHeight; room = long - innerHeight; tall = Math.max(48, innerHeight * innerHeight / long); thumb.style.height = tall + 'px'; thumb.hidden = room < 1; at(); };
- addEventListener('scroll', at, {passive: true}); addEventListener('resize', fit); new ResizeObserver(fit).observe(document.body);
- thumb.onpointerdown = e => { if (e.button) return; e.preventDefault(); thumb.setPointerCapture(e.pointerId); thumb.classList.add('held'); const y = e.clientY, from = scrollY;
-  thumb.onpointermove = m => scrollTo(0, from + (m.clientY - y) * room / (innerHeight - tall - gap * 2));
-  thumb.onpointerup = thumb.onpointercancel = () => { thumb.onpointermove = thumb.onpointerup = thumb.onpointercancel = null; thumb.classList.remove('held'); }; };
-}
-
 $('#copy').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText($('#cmd').textContent); b.textContent = 'Copied'; } catch { getSelection().selectAllChildren($('#cmd')); b.textContent = 'Press ⌘C to copy'; } setTimeout(() => { b.textContent = 'Copy command'; }, 2200); };
 }

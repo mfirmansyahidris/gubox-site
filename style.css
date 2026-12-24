@@ -1,7 +1,7 @@
 :root{color-scheme:light;--ink:#1D1F26;--soft:#4A4560;--lav:#CDBEFF;--pale:#EFEAFF;--mid:#A78BFA;--vio:#7C3AED;--deep:#3B1578;--p:0;--mx:0;--my:0;--spring:cubic-bezier(.25,1.2,.4,1)}
 *{box-sizing:border-box;min-width:0}
 html{scrollbar-color:var(--vio) transparent}
-/* With a mouse, the page's own bar floats over it, so its track is truly see-through (main.js) */
+/* With a mouse, the page's own bar floats over it, so its track is truly see-through (scrollbar.js) */
 .float{scrollbar-width:none}.float::-webkit-scrollbar{display:none}
 .thumb{position:fixed;z-index:30;top:0;right:0;width:16px;touch-action:none}
 .thumb::before{content:"";position:absolute;inset:0 4px;border-radius:4px;background:var(--vio);box-shadow:0 0 0 1.500px #EFEAFF8c;transition:inset .15s}
@@ -154,12 +154,23 @@ ol p{color:#EBE3FF;margin-top:4px;font-size:16px}.inst .btn{margin-top:28px}
 .brew code{font:15px ui-monospace,"SF Mono",Menlo,monospace;overflow-wrap:anywhere}.brew button{min-height:44px;padding:0 18px;border-radius:12px;background:#fff;color:var(--ink);font-weight:600}
 footer{background:var(--ink);color:#D9D4E8;padding:44px 0;font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}footer b{color:#fff;margin-right:auto;font-size:20px}
 
+/* Release notes: a page of their own */
+.news{background:var(--pale);padding-bottom:clamp(56px,8vw,110px)}
+.news header{position:relative;overflow:clip;background:var(--lav);padding:clamp(112px,17vh,180px) 0 clamp(48px,6vw,84px);margin-bottom:clamp(12px,2vw,28px)}
+.news header .wrap{position:relative}.news header p{margin-top:16px;max-width:34em;color:#38304f}
+.news article{display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,1fr);gap:12px clamp(24px,5vw,72px);padding:clamp(32px,4.500vw,56px) 0;scroll-margin-top:64px}
+.news article+article{border-top:2px solid #DDD2FF}
+.news h2{color:var(--vio)}.news time{display:block;margin-top:8px;color:var(--soft);font-size:15px}
+.news h3{font-size:clamp(20px,2vw,26px)}
+.news ul{margin:16px 0 0;padding-left:20px;display:grid;gap:10px;max-width:42em;color:var(--soft)}.news li::marker{color:var(--mid)}.news li b{color:var(--ink)}
+
 @media(max-width:900px){
  .nav .mid{display:none}
  .duo,.flip,.light .wrap,.inst .wrap{grid-template-columns:minmax(0,1fr)}.flip .say{order:0}
  .lift,.say,.mast{transform:none}
 }
 @media(max-width:620px){
+ .news article{grid-template-columns:minmax(0,1fr);row-gap:20px}
  .in,.big .in{font-size:3.500cqw}.wide,.side{display:none!important}
  #dash{grid-template-columns:1fr}.cells{grid-template-columns:1fr 1fr}
  .desk.top{aspect-ratio:4/5.200}.desk.mid{aspect-ratio:1/1.150}.bar{gap:.8em;padding:0 .7em}.bar>span:not(.sp){display:none}.others{gap:.6em}.others i:nth-child(n+3){display:none}.others{flex:none}.ind em{display:none}

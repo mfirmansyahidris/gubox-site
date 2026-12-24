@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>guBOX release notes</title>
+<meta name="description" content="What changed in each version of guBOX, the free utility box for the Mac.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+<symbol id="icon" viewBox="100 100 824 824"><rect x="100" y="100" width="824" height="824" rx="190" fill="#2A2D36"/><path d="M392 420V352a64 64 0 0 1 64-64h112a64 64 0 0 1 64 64V420" fill="none" stroke="#fff" stroke-width="58"/><path d="M286 392H738a62 62 0 0 1 62 62V552H224V454a62 62 0 0 1 62-62Z" fill="#A78BFA"/><path d="M224 552H800V700a62 62 0 0 1-62 62H286a62 62 0 0 1-62-62Z" fill="#7C3AED"/><path d="M430 530H594V592a44 44 0 0 1-44 44H474a44 44 0 0 1-44-44Z" fill="#fff"/></symbol>
+</defs></svg>
+
+<nav class="nav" aria-label="Main">
+ <a class="home r" href="index.html"><svg aria-hidden="true"><use href="#icon"/></svg>guBOX</a>
+ <a class="mid" href="index.html#overview">Overview</a><a class="mid" href="index.html#menubar">Menu bar</a><a class="mid" href="index.html#scroll">Scroll</a><a class="mid" href="index.html#notch">Notch</a>
+ <a class="get" href="index.html#install">Download</a>
+</nav>
+
+<main class="news">
+<header><div class="peg"></div><div class="wrap"><h1>Release notes</h1><p>What changed in each version, newest first. guBOX updates itself from the card at the bottom of its sidebar.</p></div></header>
+<div class="wrap">
+ <article id="v0.4.1"><div><h2>0.4.1</h2><time datetime="2026-12-24">24 December 2026</time></div><div><h3>A fix for Lock keyboard</h3><ul>
+  <li><b>Lock keyboard</b> needs macOS’s Input Monitoring permission for guBOX Notch. Without it, 0.4.0 showed a lock while the keys still worked. Now the notch says what is missing and opens the right settings. guBOX uses the permission only to turn keys off, not to read what you type.</li>
+  <li>Lock keyboard needs macOS 15 or later.</li>
+ </ul></div></article>
+ <article id="v0.4.0"><div><h2>0.4.0</h2><time datetime="2026-12-24">24 December 2026</time></div><div><h3>Lock the built-in keyboard</h3><ul>
+  <li>New in the notch’s Features: <b>Lock keyboard</b> turns off the built-in keyboard for 30 seconds to 5 minutes, to clean it or to put another keyboard on it. Other keyboards and the trackpad keep working.</li>
+  <li>While it is locked, the notch shows a lock and the time left. Click there to unlock it sooner. It also unlocks when the screen locks, the Mac sleeps or guBOX quits.</li>
+ </ul></div></article>
+ <article id="v0.3.0"><div><h2>0.3.0</h2><time datetime="2026-12-24">24 December 2026</time></div><div><h3>Keep awake with the lid closed</h3><ul>
+  <li>New in Keep awake: <b>Stay awake with the lid closed</b>, for as long as keep awake is on and the charger is connected. Turning it on asks for an administrator’s password in macOS’s own dialog, and the sleep setting goes back to normal by itself. The Mac keeps running and gets warm, so don’t put it in a bag.</li>
+  <li>With a feature open in the notch, clicks no longer reach the buttons behind it.</li>
+ </ul></div></article>
+ <article id="v0.2.1"><div><h2>0.2.1</h2><time datetime="2026-12-24">24 December 2026</time></div><div><h3>Copy and paste in the notch</h3><ul>
+  <li>Copy, paste and select all work in the notch’s terminal and note, with ⌘C, ⌘V and ⌘A. ⌘X cuts in the note.</li>
+  <li>⌘C with nothing selected leaves the clipboard as it is.</li>
+ </ul></div></article>
+ <article id="v0.2.0"><div><h2>0.2.0</h2><time datetime="2026-12-23">23 December 2026</time></div><div><h3>One app in Applications</h3><ul>
+  <li>The features are now inside guBOX, so Applications shows one app instead of four. What 0.1.0 installed next to it moves to the Trash, and your settings stay.</li>
+  <li>Remove a feature with a right-click in the sidebar. Its settings are kept for when you add it again.</li>
+  <li>Moving guBOX to the Trash stops its features too.</li>
+ </ul></div></article>
+ <article id="v0.1.0"><div><h2>0.1.0</h2><time datetime="2026-12-23">23 December 2026</time></div><div><h3>The first release</h3><ul>
+  <li><b>Overview</b>: CPU, memory, network, disk, battery, temperatures and the fan, with the apps that use the most of each.</li>
+  <li><b>Menu bar</b>: live indicators, a mini dashboard, and a way to collapse other apps’ icons.</li>
+  <li><b>Scroll</b>: one scroll direction for the mouse and another for the trackpad.</li>
+  <li><b>Notch</b>: a terminal, notes, a file shelf, snippets and quick tools that open from the notch.</li>
+  <li>Features are added and removed from inside the dashboard, and updates take one click.</li>
+ </ul></div></article>
+</div>
+</main>
+<footer><div class="wrap"><b class="r">guBOX</b><a href="https://github.com/mfirmansyahidris/gubox">Source code</a><a href="release-notes.html" aria-current="page">Release notes</a><a href="https://github.com/mfirmansyahidris/gubox/releases">Releases</a><a href="https://github.com/mfirmansyahidris/gubox/issues">Report a problem</a><span>MIT License</span></div></footer>
+<script src="scrollbar.js"></script>
+</body>
+</html>
